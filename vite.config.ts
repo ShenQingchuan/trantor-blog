@@ -1,0 +1,7 @@
+import process from 'node:process'
+import { cloudflare } from '@cloudflare/vite-plugin'
+import { defineConfig } from 'vite'
+
+export default defineConfig({
+  plugins: process.env.CF_BUILD === '1' ? [cloudflare()] : [],
+})

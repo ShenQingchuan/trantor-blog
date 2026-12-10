@@ -1,0 +1,25 @@
+{
+  "name": "trantor-blog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "kawapress dev",
+    "build": "kawapress build",
+    "build:cf": "kawapress build && CF_BUILD=1 cf build && node scripts/assemble-cf.mjs",
+    "preview": "kawapress preview",
+    "deploy": "pnpm build:cf && cf deploy --prebuilt"
+  },
+  "dependencies": {
+    "@earendil-works/chord": "^1.9.0",
+    "@earendil-works/pi-ai": "^1.9.0",
+    "@earendil-works/pi-durable": "^1.9.0",
+    "@earendil-works/pi-schema": "^1.9.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "rc",
+    "@kawapress/preset-iori": "^0.4.0",
+    "cf": "latest",
+    "kawapress": "^0.10.4",
+    "vite": "^8.4.1"
+  }
+}

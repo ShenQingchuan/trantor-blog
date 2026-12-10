@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .outer { stroke: #18181b; }
+    .inner { stroke: #18181b; opacity: 0.58; }
+    .core { fill: #18181b; }
+    .dot { fill: #fafaf9; }
+    @media (prefers-color-scheme: dark) {
+      .outer { stroke: #fafafa; }
+      .inner { stroke: #fafafa; opacity: 0.58; }
+      .core { fill: #fafafa; }
+      .dot { fill: #18181b; }
+    }
+  </style>
+  <path class="outer" d="M32 7 A25 25 0 1 1 7 32" stroke-width="4" stroke-linecap="round"/>
+  <path class="inner" d="M32 15.5 A16.5 16.5 0 1 1 15.5 32" stroke-width="2.8" stroke-linecap="round"/>
+  <circle class="core" cx="32" cy="32" r="5.6"/>
+  <circle class="dot" cx="32" cy="32" r="1.9"/>
+  <path class="core" d="M15.5 10 L17.1 13.9 L21 15.5 L17.1 17.1 L15.5 21 L13.9 17.1 L10 15.5 L13.9 13.9 Z"/>
+</svg>
