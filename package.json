@@ -2,6 +2,7 @@
   "name": "trantor-blog",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@11.28.10",
   "scripts": {
     "dev": "kawapress dev",
     "build": "kawapress build",
