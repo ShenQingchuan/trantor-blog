@@ -2,3 +2,8 @@ allowBuilds:
   '@google/genai': false
   protobufjs: false
   workerd: true
+# Releases of KawaPress and Pi install as soon as they are published; every other package waits out pnpm's minimum release age.
+minimumReleaseAgeExclude:
+  - kawapress
+  - '@kawapress/*'
+  - '@earendil-works/*'
