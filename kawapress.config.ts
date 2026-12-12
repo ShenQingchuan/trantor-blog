@@ -1,3 +1,4 @@
+import commentsPlugin from '@kawapress/plugin-comments'
 import { iori } from '@kawapress/preset-iori'
 
 function logoImg(src: string, alt: string, size = 22): string {
@@ -13,6 +14,16 @@ export default iori({
   title: '川陀',
   description: '个人博客，记录思考、技术与生活。',
   hostname: 'https://trantor.dokduk.cc',
+  plugins: [
+    commentsPlugin({
+      giscus: {
+        repo: 'ShenQingchuan/trantor-blog',
+        repoId: 'R_kgDOWOEMKQ',
+        category: 'Announcements',
+        categoryId: 'DIC_kwDOWOEMKc4DNRM3',
+      },
+    }),
+  ],
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'preload', href: '/fonts/trantor-script.woff2', as: 'font', type: 'font/woff2', crossorigin: '' }],
@@ -32,6 +43,10 @@ export default iori({
   letter-spacing: 0.01em;
   -webkit-text-stroke: 0.45px currentColor;
   transform: translateY(3px);
+}
+/* Comments belong to posts only; a hidden section never loads its thread. */
+.iori-main:not(.iori-main--post) .kawa-comments {
+  display: none;
 }
 `],
   ],
