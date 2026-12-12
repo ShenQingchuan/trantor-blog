@@ -546,8 +546,8 @@ packages:
       vite: ^8.2.2
       vue: ^3.5.41
 
-  '@kawapress/plugin-og-image@0.2.1':
-    resolution: {integrity: sha512-VkwmqvC2SrEMwn3e6kIj4/djVjKCWChEH+698REWRnTgLe4fB/VPL7rjXSpk6RMLQHH7h/qIBX4DRuTRpJqIow==}
+  '@kawapress/plugin-og-image@0.2.2':
+    resolution: {integrity: sha512-WqGDBauQI/TtJCY1fUrJ/XAQz2OPj+A5mKiY11hq356teCfuJyF3nBInr0sa6TmUthgr7GaGUUk8+e/+qocs5g==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       kawapress: '>=0.10.0 <0.11.0'
@@ -3109,7 +3109,7 @@ snapshots:
       vue: 3.5.47(typescript@6.0.3)
       zod: 4.6.6
 
-  '@kawapress/plugin-og-image@0.2.1(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))(vite@8.4.1(@types/node@24.19.4)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))':
+  '@kawapress/plugin-og-image@0.2.2(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))(vite@8.4.1(@types/node@24.19.4)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@fontsource/figtree': 5.3.1
       '@resvg/resvg-js': 2.6.2
@@ -3201,7 +3201,7 @@ snapshots:
       '@kawapress/plugin-feed': 0.3.1(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))
       '@kawapress/plugin-github-alerts': 0.8.6(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))(markdown-exit@1.3.0)(markdown-it@14.3.3)
       '@kawapress/plugin-image-zoom': 0.10.1(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))(markdown-exit@1.3.0)(markdown-it@14.3.3)(vite@8.4.1(@types/node@24.19.4)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
-      '@kawapress/plugin-og-image': 0.2.1(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))(vite@8.4.1(@types/node@24.19.4)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
+      '@kawapress/plugin-og-image': 0.2.2(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))(vite@8.4.1(@types/node@24.19.4)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
       '@kawapress/plugin-shiki': 0.8.7(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)(vue@3.5.47(typescript@6.0.3))
       '@kawapress/plugin-sitemap': 0.10.1(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))
       '@kawapress/plugin-toc': 0.8.6(kawapress@0.10.4(@oxc-project/types@0.160.0)(@types/markdown-it@14.2.0)(@types/node@24.19.4)(cac@7.1.1)(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3))
