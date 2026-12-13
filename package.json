@@ -19,9 +19,9 @@
   "devDependencies": {
     "@cloudflare/vite-plugin": "latest",
     "@kawapress/plugin-comments": "^0.9.1",
-    "@kawapress/preset-iori": "^0.4.0",
+    "@kawapress/preset-iori": "^0.5.1",
     "cf": "latest",
-    "kawapress": "^0.10.4",
-    "vite": "^8.4.1"
+    "kawapress": "^0.10.5",
+    "vite": "^8.4.2"
   }
 }
