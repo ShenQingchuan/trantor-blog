@@ -21,7 +21,7 @@
     "@kawapress/plugin-comments": "^0.9.1",
     "@kawapress/preset-iori": "^0.5.1",
     "cf": "latest",
-    "kawapress": "^0.10.5",
+    "kawapress": "^0.10.6",
     "vite": "^8.4.2"
   }
 }
