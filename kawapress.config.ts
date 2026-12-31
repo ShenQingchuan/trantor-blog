@@ -14,6 +14,10 @@ export default iori({
   title: '川陀',
   description: '个人博客，记录思考、技术与生活。',
   hostname: 'https://trantor.dokduk.cc',
+  ogImage: {
+    template: '.kawapress/og-card.vue',
+    logo: '/logo-dark.svg',
+  },
   plugins: [
     commentsPlugin({
       giscus: {
